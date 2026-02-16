@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>charity: water — Clean Water Starts Here</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <!-- LOGO -->
+      <div class="brand">
+        <a href="#" class="brand-link" aria-label="charity: water home">
+          <img src="img/charitywater-logo.png" alt="charity: water logo" class="brand-logo" />
+        </a>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#story">Story</a>
+        <a href="#impact">Impact</a>
+        <a href="#game">Game</a>
+        <a href="#donate" class="nav-cta">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="kicker">College students can help end the water crisis</p>
+          <h1>Clean water changes everything.</h1>
+          <p class="lead">
+            Millions of people still lack access to clean water. Your donation can fund real
+            projects and real change — starting today.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#donate">Donate now</a>
+            <a class="btn btn-ghost" href="#impact">See the impact</a>
+            <a class="btn btn-ghost" href="#game">Play the game</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">of public donations fund water projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">Fast</div>
+              <div class="stat-label">small donations still matter</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="img/hero.jpg" alt="A person carrying clean water" />
+          <div class="hero-card">
+            <p class="hero-card-title">Your campus → global impact</p>
+            <p class="hero-card-body">
+              Donate, share, or join a campus fundraiser. Small actions stack up fast.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section">
+      <div class="container split">
+        <div class="split-media">
+          <img src="img/story.jpg" alt="Community clean water project" />
+        </div>
+
+        <div class="split-text">
+          <h2>Why clean water matters</h2>
+          <p>
+            Clean water affects everything — health, school attendance, safety, and opportunity.
+            When families spend hours collecting water, it steals time from education and work.
+          </p>
+          <p>
+            charity: water funds sustainable projects and shares where the money goes.
+            You’re not donating into a black hole — you’re helping build something real.
+          </p>
+
+          <div class="bullets">
+            <div class="bullet">
+              <span class="dot"></span>
+              <div>
+                <strong>Health</strong>
+                <p>Less waterborne disease. Safer communities.</p>
+              </div>
+            </div>
+            <div class="bullet">
+              <span class="dot"></span>
+              <div>
+                <strong>Education</strong>
+                <p>More time in class, less time carrying water.</p>
+              </div>
+            </div>
+            <div class="bullet">
+              <span class="dot"></span>
+              <div>
+                <strong>Opportunity</strong>
+                <p>More time for work, family, and growth.</p>
+              </div>
+            </div>
+          </div>
+
+          <a class="text-link" href="#donate">I want to help →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>What your support can do</h2>
+          <p>Simple, direct, and actually meaningful.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>$10</h3>
+            <p>Starts momentum and helps fund real work on real projects.</p>
+          </article>
+          <article class="card">
+            <h3>$25</h3>
+            <p>Supports materials and local partners doing the on-the-ground work.</p>
+          </article>
+          <article class="card">
+            <h3>$50</h3>
+            <p>Moves the needle faster and helps communities get sustainable access.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME SECTION -->
+    <section id="game" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Play the Game</h2>
+          <p>
+            Try the student-built mini-game and see how small actions stack up.
+            Earn points, avoid waste, and keep the water moving.
+          </p>
+        </div>
+
+        <div class="game-wrap">
+          <iframe
+            class="game-embed"
+            src="game/index.html"
+            title="charity: water Game"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="game-cta">
+          <a class="btn btn-primary" href="game/index.html" target="_blank" rel="noopener">Open full screen</a>
+          <a class="btn btn-ghost" href="#donate">Support clean water</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="donate" class="section donate">
+      <div class="container donate-box">
+        <div class="donate-text">
+          <h2>Ready to make it real?</h2>
+          <p>
+            Don’t overthink it. Pick a small amount and take action.
+            If you can buy coffee, you can help someone get clean water.
+          </p>
+          <ul class="mini">
+            <li>Quick and student-friendly</li>
+            <li>Clear call-to-action</li>
+            <li>Designed to be shareable</li>
+          </ul>
+        </div>
+
+        <form class="donate-form" onsubmit="event.preventDefault(); alert('Mock checkout — replace with real link later!');">
+          <label for="amount">Donation amount</label>
+          <div class="amount-row">
+            <button class="chip" type="button" data-amt="10">$10</button>
+            <button class="chip" type="button" data-amt="25">$25</button>
+            <button class="chip" type="button" data-amt="50">$50</button>
+          </div>
+
+          <input id="amount" type="number" min="1" placeholder="Custom amount" />
+
+          <button class="btn btn-primary btn-full" type="submit">Donate (mock)</button>
+          <p class="form-note">For the assignment, this can link to charity: water’s donate page later.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© charity: water landing page concept — student project</p>
+        <p class="footer-note">Built with HTML + CSS in VS Code. Deployed with GitHub Pages.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Tiny JS just for donation chips (still mostly HTML/CSS)
+    const amountInput = document.getElementById("amount");
+    document.querySelectorAll(".chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        amountInput.value = btn.dataset.amt;
+        document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>

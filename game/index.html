@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Drop — charity: water</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-badge" aria-hidden="true">cw</div>
+        <div class="brand-text">
+          <div class="title">Water Drop</div>
+          <div class="subtitle">Collect clean water. Avoid pollution.</div>
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="hud-item">
+          <span class="label">Score</span>
+          <span id="score" class="hud-value">0</span>
+        </div>
+
+        <!-- ✅ Lives -> Quality -->
+        <div class="hud-item">
+          <span class="label">Quality</span>
+          <span class="hud-value"><span id="quality">100</span>%</span>
+        </div>
+
+        <div class="hud-item">
+          <span class="label">Time</span>
+          <span class="hud-value"><span id="time">30</span>s</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- START SCREEN -->
+      <section id="startScreen" class="card">
+        <div class="hero">
+          <div>
+            <h1>Every drop counts.</h1>
+            <p>
+              Tap the <strong>blue drops</strong> to earn points and fill the well.
+              Avoid the <strong>dark drops</strong> — they pollute the water.
+              Missing clean drops lowers your <strong>quality</strong>.
+            </p>
+
+            <div class="pills">
+              <div class="pill">💧 Good drop: <strong>+10</strong> & slight quality boost</div>
+              <div class="pill">🛢️ Bad drop: <strong>-5</strong> & big quality hit</div>
+              <div class="pill">Miss a good drop: quality drops</div>
+            </div>
+
+            <button id="startBtn" class="btn primary">Start Game</button>
+
+            <div class="note">
+              Inspired by <strong>charity: water</strong> — bringing clean and safe drinking water to people around the world.
+            </div>
+          </div>
+
+          <aside class="hero-side">
+            <div class="mini-title">How to win</div>
+            <ul class="mini-list">
+              <li>Build score by catching blue drops.</li>
+              <li>Fill the well progress bar before time runs out.</li>
+              <li>Keep quality above 0 — pollution ends the run.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- GAME SCREEN -->
+      <section id="gameScreen" class="hidden">
+        <div class="gameWrap">
+          <div id="gameArea" class="gameArea" aria-label="Game area">
+            <div class="well">
+              <div class="jerrycan" aria-hidden="true">
+                <div class="can-top"></div>
+                <div class="can-body">
+                  <div class="drop-icon">💧</div>
+                </div>
+              </div>
+              <div class="progress">
+                <div class="progress-label">Well Progress</div>
+                <div class="progress-bar">
+                  <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div id="toast" class="toast hidden"></div>
+          </div>
+
+          <div class="controls">
+            <button id="restartBtn" class="btn">Restart</button>
+            <a class="link" href="https://www.charitywater.org" target="_blank" rel="noreferrer">
+              Learn more at charitywater.org
+            </a>
+          </div>
+        </div>
+
+        <!-- GAME OVER MODAL -->
+        <div id="gameOver" class="modal hidden" role="dialog" aria-modal="true">
+          <div class="modal-card">
+            <h2 id="gameOverTitle">Time’s up!</h2>
+            <p>Your final score: <strong><span id="finalScore">0</span></strong></p>
+            <p class="fact" id="factText"></p>
+            <button id="playAgainBtn" class="btn primary">Play Again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
